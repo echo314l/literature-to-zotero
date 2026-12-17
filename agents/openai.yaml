@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature to Zotero"
+  short_description: "Batch import papers and link PDFs in Zotero on Windows"
+  default_prompt: "Use $literature-to-zotero to import my reading list into Zotero and save PDFs in the folder I specify."
